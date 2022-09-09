@@ -11,7 +11,7 @@
 
 Name:           python-%{srcname}
 Version:        1.3.2
-Release:        9%{?dist}
+Release:        9.1%{?dist}
 Summary:        Pure-python library for interacting with Yubikeys
 
 License:        BSD
@@ -96,6 +96,9 @@ nosetests-%{python3_version} -e test_challenge_response -e test_serial -e test_s
 
 
 %changelog
+* Thu Jun 16 2022 Florence Blanc-Renaud <frenaud@redhat.com> - 1.3.2-9.1
+- Rebuilt to fix NVR issue (#2097803)
+
 * Tue Jun 19 2018 Charalampos Stratakis <cstratak@redhat.com> - 1.3.2-9
 - Conditionalize the python2 subpackage
 
